@@ -18,5 +18,7 @@ A case exits with code 0 when it behaves as the table says, so CI is green only 
 
 To try another version: `dotnet run -c Release -p:MauiVersion=<version> -- bug`
 
+- Issue: https://github.com/dotnet/maui/issues/42449
+- CI run: https://github.com/TheCodeTraveler/maui-backbuttonbehavior-bound-isenabled-repro/actions/runs/51824930783
 
 Drafted by Brandon's Claude (AI) on Brandon's behalf.
